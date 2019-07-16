@@ -1,0 +1,1 @@
+A project manager governs all aspects of an ontology's lifecycle, from creating a project, and landing pages to adding members and reviewing submitted changes.
