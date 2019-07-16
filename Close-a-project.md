@@ -1,0 +1,6 @@
+If the ontology and its associated project are discontinued or no longer maintained, use this activity to gracefully close it.
+1. Update the README file and the wiki pages to reflect the closure of the project and the freezing of the development of the ontology. 
+2. In the metadata file, update the maintainer email address to a long-living address to keep the communication channel with current and future audience open.
+3. Try to close as many issues as possible, providing a workaround or an alternative development plan for them.
+5. Perform the [Release a version](Release-a-version) activity to publish the latest version of the ontology. In the release note, in addition to the fixes and solutions to the open issues, mention that the project is discontinued.
+5. On the project’s admin console select the project and archive it. Pay attention that closing a project does NOT and must not delete it. The reason is that the ontology could have been used, referenced, or forked by others. Archiving a repository transfers it to a read-only mode while maintaining the whole history.
