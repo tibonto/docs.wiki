@@ -1,0 +1,6 @@
+1. **Registry**: The registry is a central location that officially maintains entries for the ontologies that belong to the administrative realm of the registrar.
+2. **Registry Landing Page (RLP)**: The home page of the registry that explains the registry and provides access to the metadata of the entries.
+3. **Registry Entry Landing Page (RELP)**: the page that provides the metadata of a designated ontology. The URL of the entry falls under the URL of the registry.
+4. **Project**: represents a single ontology that has a unique identifier and a set of metadata attributes that describe the ontology.
+5. **Project Page**: The landing page of the project development and maintenance environment, e.g., GitHub, GitLab, etc.
+6. **Project Visiting Page**: The landing page of a publicly available system that provides access to the ontology for exploration and querying. Usually, this is a tool such as VoCol that not only visualizes the ontology and allows for visual interaction, but also provides a SPARQL endpoint over the ontology.
