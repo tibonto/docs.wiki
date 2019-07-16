@@ -1,3 +1,3 @@
 * [Home](home)
-* Definitions
+* [Definitions](Definitions-and-Acronyms)
 * Registry Manager Activities
