@@ -1,0 +1,1 @@
+Activities such as setting up the system, registering or unregistering an ontology are managed under this category.
