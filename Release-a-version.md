@@ -1,5 +1,5 @@
 When a stable version of the ontology is ready to be rolled out, this activity should be performed to orchestrate the steps required.
-1. Check out the master branch and pull from the remote.
+1. Check out the main branch and pull from the remote.
 2. Make sure all the required documents/artifacts are in place and correct.
 3. Make sure that the wiki is updated and correct; see the [Create a project](Create-a-project) and [Make and apply changes](Make-and-apply-changes) processes.
 4. If during the release process documents and files have been changed or a merge has been conducted, commit and push to the remote.
